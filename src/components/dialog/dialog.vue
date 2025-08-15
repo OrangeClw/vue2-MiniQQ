@@ -1,6 +1,6 @@
 <template>
   <div class="dialog">
-    <mu-appbar :title="userData.self.name"
+    <mu-appbar :title="userData.friend.name"
                :zDepth="0">
       <mu-icon-button icon="arrow_back"
                       slot="left"
@@ -11,7 +11,7 @@
         <mu-icon-button icon="person" @click="showPersonindex_x" />
       </div>
     </mu-appbar>
-  
+
     <!--对话内容-->
     <div>
       <div class="patch-1"></div>
@@ -25,7 +25,7 @@
          ref="end"
          style="height:0;color:rgba(0,0,0,0)">.</a>
     </div>
-  
+
     <div class="footer"
          ref="footer">
       <div class="top">
@@ -35,7 +35,7 @@
                        @blur="blur"
                        @keyup.enter.native="sendValue"
                         />
-  
+
         <mu-icon-button icon="send"
                         @click="sendValue"   />
       </div>
@@ -49,7 +49,7 @@
         <mu-icon-button icon="folder_open" />
       </div>
     </div>
-  
+
   </div>
 </template>
 <script>
@@ -164,5 +164,5 @@ export default {
         vertical-align: top
     .bottom
       margin-top: -14px
-      color:rgba(0,0,0,.3)    
+      color:rgba(0,0,0,.3)
 </style>
